@@ -1,0 +1,3 @@
+interface BakeryProduct {
+    fun displayInfo()
+}
